@@ -1,0 +1,7 @@
+Dropout_Rate: 0.005 Tau: 0.1 :: 3.481561073376047
+Dropout_Rate: 0.005 Tau: 0.15 :: 3.974561187935638
+Dropout_Rate: 0.005 Tau: 0.2 :: 3.40345852360924
+Dropout_Rate: 0.01 Tau: 0.1 :: 3.9614942222817215
+Dropout_Rate: 0.01 Tau: 0.15 :: 3.7747908899932368
+Dropout_Rate: 0.01 Tau: 0.2 :: 3.8104538176978804
+Dropout_Rate: 0.005 Tau: 0.1 :: Dropout_Rate: 0.005 Tau: 0.1 :: 
